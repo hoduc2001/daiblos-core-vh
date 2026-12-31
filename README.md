@@ -2,14 +2,14 @@
 
 Bản dịch tiếng Việt do cộng đồng làm, **không chính thức** và miễn phí. Không liên quan đến nhà phát hành game.
 
-Dành cho máy tính Windows, client tiếng Trung phồn thể, phiên bản **1.0.25_25_0_234**. Đây là bản thử nghiệm.
+Dành cho client tiếng Trung phồn thể, game bản **236**: Windows (1.0.25_25_0_236) và Android 11 trở lên (2.14.0_25_0_236). Đây là bản thử nghiệm.
 
 > [!WARNING]
 > Đây là game online. Bản này sửa một tệp của game, việc đó có thể vi phạm điều khoản và khiến **tài khoản bị khóa**. Bạn tự chịu rủi ro. Chỉ nên dùng tài khoản phụ, và gỡ bản dịch trước khi vào tài khoản chính. Game vẫn có thể nhận ra cùng một máy.
 
 ![Launcher bản Việt hóa](anh/00-launcher.jpg)
 
-## Cài đặt
+## Cài trên Windows
 
 1. Vào [Releases](https://github.com/hoduc2001/daiblos-core-vh/releases/latest), tải `CrossCore-VietHoa.exe`.
 2. Tắt game và Launcher của game.
@@ -17,13 +17,25 @@ Dành cho máy tính Windows, client tiếng Trung phồn thể, phiên bản **
 
 Muốn gỡ thì tắt game, mở lại chương trình và bấm **Gỡ**. Tệp game trở về đúng bản gốc.
 
-Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.1.zip`, giải nén rồi chạy `CAI-DAT.bat`. Gỡ bằng `GO-BO.bat`.
+Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.2.zip`, giải nén rồi chạy `CAI-DAT.bat`. Gỡ bằng `GO-BO.bat`.
 
 Tệp chưa có chữ ký số trả phí nên Windows có thể cảnh báo ứng dụng lạ. Hãy đối chiếu mã trong `SHA256.txt` trước khi chạy.
 
+## Cài trên Android
+
+Không cần root, máy tính hay ứng dụng nào khác. Đã thử trên TECNO CAMON 40 Pro (Android 16); máy khác chưa thử, Android 11 và 12 có thể không cho ghi.
+
+1. Cài game bản phồn thể, mở lên và chờ tải xong tới màn đăng nhập.
+2. Vào [Releases](https://github.com/hoduc2001/daiblos-core-vh/releases/latest), tải và cài tệp `CrossCore-VietHoa-Android-….apk`.
+3. Mở ứng dụng, làm theo hướng dẫn để bật **Tùy chọn nhà phát triển** và **Gỡ lỗi không dây**.
+4. Trong **Gỡ lỗi không dây**, chọn **Ghép cặp thiết bị bằng mã ghép cặp**. Giữ nguyên ô hiện mã, kéo thông báo xuống, bấm ⌄ rồi **Nhập mã**. Chỉ cần ghép một lần.
+5. Đánh dấu ô xác nhận rồi bấm **Cài bản Việt hóa**. Xong thì tắt **Gỡ lỗi không dây**.
+
+Muốn gỡ thì bật lại **Gỡ lỗi không dây**, mở ứng dụng và bấm **Gỡ bản Việt hóa**. Hãy gỡ bản dịch trước khi xóa ứng dụng.
+
 ## Hình ảnh
 
-Chụp trong game với bản dịch 0.9.1. Chữ Trung còn lại là chữ nằm trong ảnh của game.
+Chụp trong game với bản dịch 0.9.1 trên Windows. Chữ Trung còn lại là chữ nằm trong ảnh của game.
 
 <table>
 <tr>
@@ -46,7 +58,7 @@ Chụp trong game với bản dịch 0.9.1. Chữ Trung còn lại là chữ n�
 
 ## Chương trình làm gì
 
-- Chỉ sửa đúng một tệp: `client\DAIBLOSCORE_Data\GameHotRes\Custom\luascripts`.
+- Chỉ sửa đúng một tệp chữ của game (`luascripts`). Trên Windows: `client\DAIBLOSCORE_Data\GameHotRes\Custom`. Trên Android: `Android/data/com.gamebeans.gp.jczx/files/Custom`.
 - Sao lưu tệp gốc trước khi sửa, kiểm tra mã SHA-256 trước và sau khi ghi. Sai phiên bản thì dừng, không sửa gì.
 - Khi mở, chương trình tìm bản dịch mới tại kho này và chỉ nhận bản có chữ ký hợp lệ. Tự động cập nhật mặc định tắt.
 - Không đọc tài khoản hay mật khẩu, không gửi dữ liệu của bạn.
