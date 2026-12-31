@@ -17,7 +17,7 @@ Dành cho client tiếng Trung phồn thể, game bản **236**: Windows (1.0.25
 
 Muốn gỡ thì tắt game, mở lại chương trình và bấm **Gỡ**. Tệp game trở về đúng bản gốc.
 
-Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.2.zip`, giải nén rồi chạy `CAI-DAT.bat`. Gỡ bằng `GO-BO.bat`.
+Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.3.zip`, giải nén rồi chạy `CAI-DAT.bat`. Gỡ bằng `GO-BO.bat`.
 
 Tệp chưa có chữ ký số trả phí nên Windows có thể cảnh báo ứng dụng lạ. Hãy đối chiếu mã trong `SHA256.txt` trước khi chạy.
 
