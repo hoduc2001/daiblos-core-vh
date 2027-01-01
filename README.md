@@ -15,6 +15,8 @@ Dành cho client tiếng Trung phồn thể, game bản **236**: Windows (1.0.25
 2. Tắt game và Launcher của game.
 3. Mở tệp vừa tải, đánh dấu ô xác nhận rồi bấm **Cài bản Việt hóa**.
 
+Muốn đổi hình nền launcher, bấm **Đổi nền** ở góc dưới bên trái rồi chọn ảnh hoặc video MP4 của bạn.
+
 Muốn gỡ thì tắt game, mở lại chương trình và bấm **Gỡ**. Tệp game trở về đúng bản gốc.
 
 Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.3.zip`, giải nén rồi chạy `CAI-DAT.bat`. Gỡ bằng `GO-BO.bat`.
