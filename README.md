@@ -27,9 +27,11 @@ Không cần root, máy tính hay ứng dụng nào khác. Đã thử trên TECN
 
 1. Cài game bản phồn thể, mở lên và chờ tải xong tới màn đăng nhập.
 2. Vào [Releases](https://github.com/hoduc2001/daiblos-core-vh/releases/latest), tải và cài tệp `CrossCore-VietHoa-Android-….apk`.
-3. Mở ứng dụng, làm theo hướng dẫn để bật **Tùy chọn nhà phát triển** và **Gỡ lỗi không dây**.
+3. Mở ứng dụng, làm theo hướng dẫn để bật **Tùy chọn nhà phát triển** và **Gỡ lỗi không dây**. Nếu máy hỏi có cho phép trên mạng Wi‑Fi này không, bấm **Cho phép**.
 4. Trong **Gỡ lỗi không dây**, chọn **Ghép cặp thiết bị bằng mã ghép cặp**. Giữ nguyên ô hiện mã, kéo thông báo xuống, bấm ⌄ rồi **Nhập mã**. Chỉ cần ghép một lần.
 5. Đánh dấu ô xác nhận rồi bấm **Cài bản Việt hóa**. Xong thì tắt **Gỡ lỗi không dây**.
+
+Khi có bản dịch mới: cài đè ứng dụng mới lên ứng dụng cũ, bật lại **Gỡ lỗi không dây**, mở ứng dụng rồi bấm **Cập nhật lên …**. Đừng gỡ ứng dụng cũ trước, vì bản sao tệp gốc của game nằm trong đó.
 
 Muốn gỡ thì bật lại **Gỡ lỗi không dây**, mở ứng dụng và bấm **Gỡ bản Việt hóa**. Hãy gỡ bản dịch trước khi xóa ứng dụng.
 
