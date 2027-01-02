@@ -9,17 +9,24 @@ Dành cho client tiếng Trung phồn thể, game bản **236**: Windows (1.0.25
 
 ![Launcher bản Việt hóa](anh/00-launcher.jpg)
 
+<sub>Ảnh chụp từ launcher đời trước, các nút ở bản 1.5.0 đã đổi.</sub>
+
 ## Cài trên Windows
 
 1. Vào [Releases](https://github.com/hoduc2001/daiblos-core-vh/releases/latest), tải `CrossCore-VietHoa.exe`.
 2. Tắt game và Launcher của game.
-3. Mở tệp vừa tải, đánh dấu ô xác nhận rồi bấm **Cài bản Việt hóa**.
+3. Mở tệp vừa tải, đánh dấu ô xác nhận rồi bấm **Chơi bản Việt hóa**. Launcher tự mở game và thu nhỏ.
+4. Chơi xong thì tắt game, và cả Launcher của game nếu còn mở. Vài giây sau launcher trả tệp game về bản gốc.
+
+Từ launcher 1.5.0, bản dịch chỉ có khi bạn mở game bằng **Chơi bản Việt hóa**. Mở game theo cách thường thì vẫn là tiếng Trung. Đừng tắt launcher khi đang chơi. Nếu máy mất điện hay tắt đột ngột giữa chừng, tệp game còn ở bản Việt hóa; mở lại launcher là nó trả về bản gốc.
+
+Cách này chỉ để tiện đổi qua lại, **không làm giảm nguy cơ bị khóa tài khoản**.
 
 Muốn đổi hình nền launcher, bấm **Đổi nền** ở góc dưới bên trái rồi chọn ảnh hoặc video MP4 của bạn.
 
-Muốn gỡ thì tắt game, mở lại chương trình và bấm **Gỡ**. Tệp game trở về đúng bản gốc.
+Không muốn dùng nữa thì tắt game, chờ launcher báo **Đã trả lại bản gốc** rồi xóa tệp `CrossCore-VietHoa.exe`.
 
-Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.3.zip`, giải nén rồi chạy `CAI-DAT.bat`. Gỡ bằng `GO-BO.bat`.
+Không muốn dùng tệp `.exe`? Tải `CrossCore-VietHoa-0.9.3.zip`, giải nén rồi chạy `CAI-DAT.bat`. Cách này cài hẳn vào game, mở game kiểu nào cũng là tiếng Việt, tới khi bạn chạy `GO-BO.bat`. Đừng dùng chung với launcher, vì launcher 1.5.0 sẽ trả game về bản gốc khi mở.
 
 Tệp chưa có chữ ký số trả phí nên Windows có thể cảnh báo ứng dụng lạ. Hãy đối chiếu mã trong `SHA256.txt` trước khi chạy.
 
